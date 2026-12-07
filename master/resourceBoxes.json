@@ -4770,6 +4770,13 @@
     "assetbundleName": null,
     "resourceBoxPurpose": "billing_shop_item",
     "name": null,
+    "id": 500,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
     "id": 506,
     "resourceBoxType": "expand"
   },
@@ -7171,6 +7178,55 @@
     "assetbundleName": null,
     "resourceBoxPurpose": "billing_shop_item",
     "name": null,
+    "id": 51231,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
+    "id": 51232,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
+    "id": 51235,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
+    "id": 51243,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
+    "id": 51244,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
+    "id": 51245,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
+    "id": 51246,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item",
+    "name": null,
     "id": 60055,
     "resourceBoxType": "expand"
   },
@@ -9313,6 +9369,34 @@
     "assetbundleName": null,
     "resourceBoxPurpose": "billing_shop_item_bonus",
     "name": null,
+    "id": 103,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
+    "id": 104,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
+    "id": 105,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
+    "id": 106,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
     "id": 1000,
     "resourceBoxType": "expand"
   },
@@ -9719,6 +9803,27 @@
     "assetbundleName": null,
     "resourceBoxPurpose": "billing_shop_item_bonus",
     "name": null,
+    "id": 51244,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
+    "id": 51245,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
+    "id": 51246,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
     "id": 90001,
     "resourceBoxType": "expand"
   },
@@ -10084,6 +10189,34 @@
     "resourceBoxPurpose": "billing_shop_item_random_box",
     "name": null,
     "id": 35,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_random_box",
+    "name": null,
+    "id": 42,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_random_box",
+    "name": null,
+    "id": 43,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_random_box",
+    "name": null,
+    "id": 44,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_random_box",
+    "name": null,
+    "id": 45,
     "resourceBoxType": "expand"
   },
   {
@@ -100116,56 +100249,56 @@
   {
     "assetbundleName": "limit_mission_02",
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "MEIKO纪念日服装",
     "id": 1017,
     "resourceBoxType": "costume_3d"
   },
   {
     "assetbundleName": "limit_mission_03",
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "镜音铃&镜音连纪念日服装",
     "id": 1018,
     "resourceBoxType": "costume_3d"
   },
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "MEIKO纪念日蛋糕头套",
     "id": 1019,
     "resourceBoxType": "expand"
   },
   {
-    "assetbundleName": null,
+    "assetbundleName": "limit_mission_accessory_1003",
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "镜音铃&镜音连纪念日蛋糕头套",
     "id": 1020,
-    "resourceBoxType": "expand"
+    "resourceBoxType": "list"
   },
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "果汁",
     "id": 1021,
     "resourceBoxType": "expand"
   },
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "鱼",
     "id": 1022,
     "resourceBoxType": "expand"
   },
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "葡萄特调",
     "id": 1023,
     "resourceBoxType": "expand"
   },
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "冰棍",
     "id": 1024,
     "resourceBoxType": "expand"
   },
@@ -158888,14 +159021,14 @@
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "gacha_extra",
-    "name": "財運の紙きれ×3",
+    "name": "财运灵签×3",
     "id": 69,
     "resourceBoxType": "expand"
   },
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "gacha_extra",
-    "name": "財運の紙きれ×30",
+    "name": "财运灵签×30",
     "id": 70,
     "resourceBoxType": "expand"
   },
@@ -166161,63 +166294,63 @@
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "クリスマスボックス",
+    "name": "圣诞节礼盒",
     "id": 212,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "年末プレゼントボックス",
+    "name": "年末礼盒",
     "id": 213,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "年末プレゼントボックス",
+    "name": "年末礼盒",
     "id": 214,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "年末プレゼントボックス",
+    "name": "年末礼盒",
     "id": 215,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "行く年来る年プレゼントボックス",
+    "name": "辞旧迎新礼盒",
     "id": 216,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "行く年来る年プレゼントボックス",
+    "name": "辞旧迎新礼盒",
     "id": 217,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "行く年来る年プレゼントボックス",
+    "name": "辞旧迎新礼盒",
     "id": 218,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "行く年来る年プレゼントボックス",
+    "name": "辞旧迎新礼盒",
     "id": 219,
     "resourceBoxType": "list"
   },
   {
     "assetbundleName": "item_box_special",
     "resourceBoxPurpose": "login_bonus",
-    "name": "行く年来る年プレゼントボックス",
+    "name": "辞旧迎新礼盒",
     "id": 220,
     "resourceBoxType": "list"
   },
@@ -168005,6 +168138,13 @@
     "name": "免费水晶×300\n枫叶币×50",
     "id": 2180,
     "resourceBoxType": "list"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "login_bonus",
+    "name": "心愿碎片×100",
+    "id": 2181,
+    "resourceBoxType": "expand"
   },
   {
     "assetbundleName": null,
@@ -212025,28 +212165,28 @@
   {
     "assetbundleName": "live_mission_050",
     "resourceBoxPurpose": "mission_reward",
-    "name": "短上衣",
+    "name": "夹克",
     "id": 1660,
     "resourceBoxType": "costume_3d"
   },
   {
     "assetbundleName": "live_mission_050_01",
     "resourceBoxPurpose": "mission_reward",
-    "name": "短上衣[其他颜色1]",
+    "name": "夹克[其他颜色1]",
     "id": 1661,
     "resourceBoxType": "costume_3d"
   },
   {
     "assetbundleName": "live_mission_050_02",
     "resourceBoxPurpose": "mission_reward",
-    "name": "短上衣[其他颜色2]",
+    "name": "夹克[其他颜色2]",
     "id": 1662,
     "resourceBoxType": "costume_3d"
   },
   {
     "assetbundleName": "live_mission_050_03",
     "resourceBoxPurpose": "mission_reward",
-    "name": "短上衣[其他颜色3]",
+    "name": "夹克[其他颜色3]",
     "id": 1663,
     "resourceBoxType": "costume_3d"
   },
@@ -221057,6 +221197,13 @@
     "resourceBoxPurpose": "mission_reward",
     "name": "招募券×1、枫叶币×50",
     "id": 400108,
+    "resourceBoxType": "list"
+  },
+  {
+    "assetbundleName": "item_box_special",
+    "resourceBoxPurpose": "mission_reward",
+    "name": "演出能量饮料（大）×3、水晶×500",
+    "id": 400109,
     "resourceBoxType": "list"
   },
   {

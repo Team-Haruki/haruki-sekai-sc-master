@@ -1046,6 +1046,136 @@
     "startAt": 1793289600000
   },
   {
+    "assetbundleName": "christmas_2025",
+    "endAt": 1798214340000,
+    "id": 200,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 349,
+        "resourceBoxId": 212,
+        "limitedLoginBonusId": 200
+      }
+    ],
+    "startAt": 1797955200000
+  },
+  {
+    "assetbundleName": "countdown_2026",
+    "endAt": 1798473599000,
+    "id": 201,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 350,
+        "resourceBoxId": 213,
+        "limitedLoginBonusId": 201
+      }
+    ],
+    "startAt": 1798387200000
+  },
+  {
+    "assetbundleName": "countdown_2026",
+    "endAt": 1798559999000,
+    "id": 202,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 351,
+        "resourceBoxId": 214,
+        "limitedLoginBonusId": 202
+      }
+    ],
+    "startAt": 1798473600000
+  },
+  {
+    "assetbundleName": "countdown_2026",
+    "endAt": 1798646399000,
+    "id": 203,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 352,
+        "resourceBoxId": 215,
+        "limitedLoginBonusId": 203
+      }
+    ],
+    "startAt": 1798560000000
+  },
+  {
+    "assetbundleName": "newyear_2026",
+    "endAt": 1800475199000,
+    "id": 204,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 353,
+        "resourceBoxId": 216,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 2,
+        "id": 354,
+        "resourceBoxId": 217,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 3,
+        "id": 355,
+        "resourceBoxId": 218,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 4,
+        "id": 356,
+        "resourceBoxId": 217,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 5,
+        "id": 357,
+        "resourceBoxId": 218,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 6,
+        "id": 358,
+        "resourceBoxId": 217,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 7,
+        "id": 359,
+        "resourceBoxId": 218,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 8,
+        "id": 360,
+        "resourceBoxId": 219,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 9,
+        "id": 361,
+        "resourceBoxId": 220,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 10,
+        "id": 362,
+        "resourceBoxId": 219,
+        "limitedLoginBonusId": 204
+      },
+      {
+        "day": 11,
+        "id": 363,
+        "resourceBoxId": 220,
+        "limitedLoginBonusId": 204
+      }
+    ],
+    "startAt": 1798689600000
+  },
+  {
     "assetbundleName": "compass_collabo_2026",
     "endAt": 1793807999000,
     "id": 209,
@@ -3860,6 +3990,20 @@
       }
     ],
     "startAt": 1791086400000
+  },
+  {
+    "assetbundleName": "login_taigu",
+    "endAt": 1803225599000,
+    "id": 1186,
+    "limitedLoginBonusDetails": [
+      {
+        "day": 1,
+        "id": 1469,
+        "resourceBoxId": 2181,
+        "limitedLoginBonusId": 1186
+      }
+    ],
+    "startAt": 1797836400000
   },
   {
     "assetbundleName": "login_ganen",

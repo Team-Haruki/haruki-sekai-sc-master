@@ -52,5 +52,11 @@
     "type": "information",
     "funcId": 10300,
     "channels": "taptap,bsdk,App Store"
+  },
+  {
+    "id": 21,
+    "type": "billing_shop_to_web",
+    "funcId": 20070,
+    "channels": "App Store"
   }
 ]

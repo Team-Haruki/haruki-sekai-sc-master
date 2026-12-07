@@ -1726,6 +1726,74 @@
     "billingShopTabChildId": 2000
   },
   {
+    "id": 10192,
+    "seq": 46402,
+    "billingShopItemType": "value_set",
+    "name": "元旦福袋 2027",
+    "description": "招募券×10\n心愿结晶×1",
+    "billableLimitType": "count",
+    "billableLimitValue": 2,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_10192",
+    "resourceBoxId": 500,
+    "bonusResourceBoxId": 103,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 10193,
+    "seq": 46401,
+    "billingShopItemType": "value_set",
+    "name": "元旦我的「世界」福袋 2027",
+    "description": "招募券×10\n凿岩机×1\n电锯×1\n七彩记忆×3",
+    "billableLimitType": "count",
+    "billableLimitValue": 2,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_10193",
+    "resourceBoxId": 500,
+    "bonusResourceBoxId": 104,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 10194,
+    "seq": 46400,
+    "billingShopItemType": "value_set",
+    "name": "元旦区域道具升级福袋 2027",
+    "description": "招募券×10\n奇异种子×50\n心愿之露×5\n硬币×100000",
+    "billableLimitType": "count",
+    "billableLimitValue": 2,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_10194",
+    "resourceBoxId": 500,
+    "bonusResourceBoxId": 105,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 10195,
+    "seq": 46399,
+    "billingShopItemType": "value_set",
+    "name": "元旦养成福袋 2027",
+    "description": "招募券×10\n练习乐谱（高级）×20\n技能升级乐谱（高级）×5\n奇迹晶石×100\n可爱晶石×200\n帅气晶石×200\n纯真晶石×200\n快乐晶石×200\n神秘晶石×200",
+    "billableLimitType": "count",
+    "billableLimitValue": 2,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_10195",
+    "resourceBoxId": 500,
+    "bonusResourceBoxId": 106,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
     "id": 50002,
     "seq": 45876,
     "billingShopItemType": "value_set",
@@ -4637,7 +4705,7 @@
     "resourceBoxId": 51198,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51199,
@@ -4653,7 +4721,7 @@
     "resourceBoxId": 51199,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51200,
@@ -4669,7 +4737,7 @@
     "resourceBoxId": 51200,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51201,
@@ -4685,7 +4753,7 @@
     "resourceBoxId": 51201,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51202,
@@ -4701,7 +4769,7 @@
     "resourceBoxId": 51202,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51203,
@@ -4717,7 +4785,7 @@
     "resourceBoxId": 51203,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51204,
@@ -4733,7 +4801,7 @@
     "resourceBoxId": 51204,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51205,
@@ -4749,7 +4817,7 @@
     "resourceBoxId": 51205,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51206,
@@ -4765,7 +4833,7 @@
     "resourceBoxId": 51206,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51207,
@@ -4781,7 +4849,7 @@
     "resourceBoxId": 51207,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51208,
@@ -4797,7 +4865,7 @@
     "resourceBoxId": 51208,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51209,
@@ -4813,7 +4881,7 @@
     "resourceBoxId": 51209,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51210,
@@ -4829,7 +4897,7 @@
     "resourceBoxId": 51210,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51211,
@@ -4845,7 +4913,7 @@
     "resourceBoxId": 51211,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51212,
@@ -4861,7 +4929,7 @@
     "resourceBoxId": 51212,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51213,
@@ -4877,7 +4945,7 @@
     "resourceBoxId": 51213,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51214,
@@ -4893,7 +4961,7 @@
     "resourceBoxId": 51214,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51215,
@@ -4909,7 +4977,7 @@
     "resourceBoxId": 51215,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51216,
@@ -4925,7 +4993,7 @@
     "resourceBoxId": 51216,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51217,
@@ -4941,7 +5009,7 @@
     "resourceBoxId": 51217,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51218,
@@ -4957,7 +5025,7 @@
     "resourceBoxId": 51218,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51219,
@@ -4973,7 +5041,7 @@
     "resourceBoxId": 51219,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51220,
@@ -4989,7 +5057,7 @@
     "resourceBoxId": 51220,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51221,
@@ -5005,7 +5073,7 @@
     "resourceBoxId": 51221,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51222,
@@ -5021,7 +5089,7 @@
     "resourceBoxId": 51222,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51223,
@@ -5037,7 +5105,7 @@
     "resourceBoxId": 51223,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51224,
@@ -5053,7 +5121,7 @@
     "resourceBoxId": 51224,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51225,
@@ -5069,7 +5137,7 @@
     "resourceBoxId": 51225,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51226,
@@ -5085,7 +5153,7 @@
     "resourceBoxId": 51226,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51227,
@@ -5101,7 +5169,7 @@
     "resourceBoxId": 51227,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51228,
@@ -5117,7 +5185,7 @@
     "resourceBoxId": 51228,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51229,
@@ -5133,7 +5201,7 @@
     "resourceBoxId": 51229,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
   },
   {
     "id": 51230,
@@ -5149,7 +5217,155 @@
     "resourceBoxId": 51230,
     "startAt": 1795147200000,
     "endAt": 1796572799000,
-    "billingShopTabChildId": 1900
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51231,
+    "seq": 46380,
+    "billingShopItemType": "value_set",
+    "billingProductGroupId": 51247,
+    "name": "圣诞惊喜礼包A",
+    "description": "必得圣诞袜子，另随机获得以下一种：招募券×3（1%）、招募券×1（33%）、圣诞节蛋糕×3（33%）、免费水晶×300（33%）",
+    "billableLimitType": "count",
+    "billableLimitValue": 2,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51231",
+    "resourceBoxId": 51231,
+    "randomBoxGroupId": 9,
+    "startAt": 1797998400000,
+    "endAt": 1798776000000,
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51232,
+    "seq": 46379,
+    "billingShopItemType": "value_set",
+    "billingProductGroupId": 51232,
+    "name": "圣诞惊喜礼包B",
+    "description": "招募券×5\n圣诞袜子×1\n圣诞节蛋糕×10",
+    "billableLimitType": "count",
+    "billableLimitValue": 2,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51232",
+    "resourceBoxId": 51232,
+    "startAt": 1797998400000,
+    "endAt": 1798776000000,
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51233,
+    "seq": 46377,
+    "billingShopItemType": "value_set",
+    "name": "[复刻]「少女风・冬日大衣」服装礼包",
+    "description": "「少女风・冬日大衣」全色",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51233",
+    "resourceBoxId": 51086,
+    "startAt": 1797998400000,
+    "endAt": 1798776000000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51234,
+    "seq": 46376,
+    "billingShopItemType": "value_set",
+    "name": "[复刻]「时尚风・冬日大衣」服装礼包",
+    "description": "「时尚风・冬日大衣」全色",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51234",
+    "resourceBoxId": 51087,
+    "startAt": 1797998400000,
+    "endAt": 1798776000000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51235,
+    "seq": 46375,
+    "billingShopItemType": "value_set",
+    "name": "[复刻]圣诞装☆2025",
+    "description": "圣诞装☆2025男女全色系",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51235",
+    "resourceBoxId": 51235,
+    "startAt": 1797998400000,
+    "endAt": 1798776000000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51243,
+    "seq": 46406,
+    "billingShopItemType": "value_set",
+    "name": "[复刻]盛装神驹服装礼包",
+    "description": "盛装神驹（女款）全色\n盛装神驹（男款）全色",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51243",
+    "resourceBoxId": 51243,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51244,
+    "seq": 46405,
+    "billingShopItemType": "value_set",
+    "billingProductGroupId": 51244,
+    "name": "[2027 元旦特惠] 水晶礼包A",
+    "description": "付费水晶×3000\n免费水晶×600（奖励）",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51244",
+    "resourceBoxId": 51244,
+    "bonusResourceBoxId": 51244,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51245,
+    "seq": 46404,
+    "billingShopItemType": "value_set",
+    "billingProductGroupId": 51245,
+    "name": "[2027 元旦特惠] 水晶礼包B",
+    "description": "付费水晶×7000\n免费水晶×1200（奖励）",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51245",
+    "resourceBoxId": 51245,
+    "bonusResourceBoxId": 51245,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "billingShopTabChildId": 2000
+  },
+  {
+    "id": 51246,
+    "seq": 46403,
+    "billingShopItemType": "value_set",
+    "billingProductGroupId": 51246,
+    "name": "[2027 元旦特惠] 水晶礼包C",
+    "description": "付费水晶×14500\n免费水晶×2500（奖励）",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_51246",
+    "resourceBoxId": 51246,
+    "bonusResourceBoxId": 51246,
+    "startAt": 1798603200000,
+    "endAt": 1799639999000,
+    "billingShopTabChildId": 2000
   },
   {
     "id": 60000,
@@ -7049,7 +7265,7 @@
   },
   {
     "id": 263017,
-    "seq": 46378,
+    "seq": 46374,
     "billingShopItemType": "value_set",
     "billingProductGroupId": 263017,
     "name": "「冬至」装饰礼包",

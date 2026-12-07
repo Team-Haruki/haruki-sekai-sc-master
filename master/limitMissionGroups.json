@@ -131,7 +131,7 @@
     "barIcon": "LimitMissionTwins",
     "distributionEndAt": 1799024399000,
     "endAt": 1798981199000,
-    "iconAssetbundleName": "limitmission_twins",
+    "iconAssetbundleName": "limitmission_kagami",
     "id": 33,
     "keyMissionId": 211,
     "name": "镜音铃&镜音连纪念日",
@@ -139,7 +139,7 @@
     "startAt": 1798056000000
   },
   {
-    "assetbundleName": "mission_ganen",
+    "assetbundleName": "limitmission_miku_25",
     "distributionEndAt": 1796529599000,
     "endAt": 1796486399000,
     "id": 34,
@@ -147,5 +147,15 @@
     "name": "感恩节限时任务",
     "seq": 16,
     "startAt": 1795665600000
+  },
+  {
+    "assetbundleName": "mission_taigu",
+    "distributionEndAt": 1803268799000,
+    "endAt": 1803225599000,
+    "id": 35,
+    "keyMissionId": 224,
+    "name": "太鼓之达人联动纪念限时任务",
+    "seq": 17,
+    "startAt": 1797836400000
   }
 ]

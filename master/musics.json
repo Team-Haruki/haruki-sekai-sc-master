@@ -9577,7 +9577,7 @@
     "fillerSec": 7.8653998374938965,
     "infos": [
       {
-        "title": "魔法みたいなミュージック！",
+        "title": "如同魔法一般的音乐！",
         "creator": "OSTER project",
         "lyricist": "OSTER project",
         "composer": "OSTER project",
@@ -12316,7 +12316,7 @@
     "fillerSec": 8.310400009155273,
     "infos": [
       {
-        "title": "まにまに",
+        "title": "随之任之",
         "creator": "r-906",
         "lyricist": "r-906",
         "composer": "r-906",
@@ -15563,6 +15563,7 @@
         "arranger": "ビートまりお×まろん、まらしぃ、Masayoshi Minoshima"
       }
     ],
+    "musicCollaborationId": 6,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
@@ -15596,6 +15597,7 @@
         "arranger": "ビートまりお×まろん"
       }
     ],
+    "musicCollaborationId": 6,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
@@ -15629,6 +15631,7 @@
         "arranger": "ビートまりお×まろん"
       }
     ],
+    "musicCollaborationId": 6,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
@@ -18160,7 +18163,7 @@
     "fillerSec": 9.0,
     "infos": [
       {
-        "title": "IMAWANOKIWA",
+        "title": "临终之际",
         "creator": "いよわ",
         "lyricist": "いよわ",
         "composer": "いよわ",
@@ -20057,7 +20060,7 @@
     "fillerSec": 9.0,
     "infos": [
       {
-        "title": "那个夏日已然饱和",
+        "title": "那个夏日已然饱和。",
         "creator": "カンザキイオリ",
         "lyricist": "カンザキイオリ",
         "composer": "カンザキイオリ",
@@ -20486,7 +20489,7 @@
     "fillerSec": 9.0,
     "infos": [
       {
-        "title": "ロケットサイダー",
+        "title": "Rocket Cider",
         "creator": "ナユタン星人",
         "lyricist": "ナユタン星人",
         "composer": "ナユタン星人",
@@ -20951,7 +20954,7 @@
     "fillerSec": 8.642900466918945,
     "infos": [
       {
-        "title": "カラフルファンデーション",
+        "title": "七彩粉底",
         "creator": "みきとP",
         "lyricist": "みきとP",
         "composer": "みきとP",
@@ -21182,7 +21185,7 @@
     "fillerSec": 9.0,
     "infos": [
       {
-        "title": "魔法少女とチョコレゐト",
+        "title": "魔法少女与巧克力",
         "creator": "ピノキオピー",
         "lyricist": "ピノキオピー",
         "composer": "ピノキオピー",
@@ -21223,6 +21226,108 @@
       }
     ],
     "musicCollaborationId": 13,
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
+    "id": 707,
+    "seq": 99999105,
+    "releaseConditionId": 10,
+    "categories": [
+      {
+        "musicCategoryName": "image"
+      }
+    ],
+    "title": "さいたま2000",
+    "pronunciation": "さいたまにせん",
+    "creatorArtistId": 306,
+    "lyricist": "LindaAI-CUE(BNSI)",
+    "composer": "LindaAI-CUE(BNSI)",
+    "arranger": "LindaAI-CUE(BNSI)",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_707",
+    "publishedAt": 1797836400000,
+    "releasedAt": 1797836400000,
+    "fillerSec": 9.0,
+    "infos": [
+      {
+        "title": "埼玉2000",
+        "creator": "LindaAI-CUE(BNSI)",
+        "lyricist": "LindaAI-CUE(BNSI)",
+        "composer": "LindaAI-CUE(BNSI)",
+        "arranger": "LindaAI-CUE(BNSI)"
+      }
+    ],
+    "musicCollaborationId": 12,
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
+    "id": 708,
+    "seq": 99999106,
+    "releaseConditionId": 10,
+    "categories": [
+      {
+        "musicCategoryName": "image"
+      }
+    ],
+    "title": "幽玄ノ乱",
+    "pronunciation": "ゆうげんのらん",
+    "creatorArtistId": 307,
+    "lyricist": "-",
+    "composer": "世阿弥",
+    "arranger": "世阿弥",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_708",
+    "publishedAt": 1798009200000,
+    "releasedAt": 1798009200000,
+    "fillerSec": 7.5,
+    "infos": [
+      {
+        "title": "幽玄之乱",
+        "creator": "世阿弥",
+        "lyricist": "-",
+        "composer": "世阿弥",
+        "arranger": "世阿弥"
+      }
+    ],
+    "musicCollaborationId": 12,
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
+    "id": 709,
+    "seq": 99999107,
+    "releaseConditionId": 10,
+    "categories": [
+      {
+        "musicCategoryName": "image"
+      }
+    ],
+    "title": "初音ミクの消失−劇場版−",
+    "pronunciation": "はつねみくのしょうしつげきじょうばん",
+    "creatorArtistId": 23,
+    "lyricist": "cosMo@暴走P",
+    "composer": "cosMo@暴走P",
+    "arranger": "cosMo@暴走P",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_709",
+    "publishedAt": 1797922800000,
+    "releasedAt": 1797922800000,
+    "fillerSec": 7.199999809265137,
+    "infos": [
+      {
+        "title": "初音未来的消失-剧场版-",
+        "creator": "cosMo@暴走P",
+        "lyricist": "cosMo@暴走P",
+        "composer": "cosMo@暴走P",
+        "arranger": "cosMo@暴走P"
+      }
+    ],
+    "musicCollaborationId": 12,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
