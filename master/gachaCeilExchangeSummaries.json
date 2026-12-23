@@ -3789,10 +3789,10 @@
   },
   {
     "id": 83,
-    "seq": 315905600,
-    "assetbundleName": "ab_gacha_208",
-    "startAt": 1684036800000,
-    "endAt": 1687589999000,
+    "seq": 199870400,
+    "assetbundleName": "ab_gacha_445",
+    "startAt": 1800072000000,
+    "endAt": 1803873599000,
     "gachaCeilExchanges": [
       {
         "id": 282,
@@ -3876,6 +3876,18 @@
         "exchangeLimit": 10,
         "gachaCeilExchangeCost": {
           "quantity": 10,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 83
+        },
+        "substituteCosts": []
+      },
+      {
+        "id": 1000145,
+        "gachaCeilExchangeSummaryId": 83,
+        "seq": 5,
+        "resourceBoxId": 9999,
+        "gachaCeilExchangeCost": {
+          "quantity": 1,
           "resourceType": "gacha_ceil_item",
           "resourceId": 83
         },
@@ -12127,6 +12139,104 @@
       }
     ],
     "gachaCeilItemId": 241
+  },
+  {
+    "id": 246,
+    "seq": 198660800,
+    "assetbundleName": "ab_gacha_423",
+    "startAt": 1801281600000,
+    "endAt": 1805083199000,
+    "gachaCeilExchanges": [
+      {
+        "id": 853,
+        "gachaCeilExchangeSummaryId": 246,
+        "seq": 1,
+        "resourceBoxId": 732,
+        "gachaCeilExchangeLabelType": "limited",
+        "substituteLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 300,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 246
+        },
+        "substituteCosts": [
+          {
+            "id": 413,
+            "resourceType": "material",
+            "resourceId": 48,
+            "substituteQuantity": 10
+          }
+        ]
+      },
+      {
+        "id": 854,
+        "gachaCeilExchangeSummaryId": 246,
+        "seq": 2,
+        "resourceBoxId": 733,
+        "gachaCeilExchangeLabelType": "limited",
+        "substituteLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 300,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 246
+        },
+        "substituteCosts": [
+          {
+            "id": 414,
+            "resourceType": "material",
+            "resourceId": 48,
+            "substituteQuantity": 10
+          }
+        ]
+      },
+      {
+        "id": 855,
+        "gachaCeilExchangeSummaryId": 246,
+        "seq": 3,
+        "resourceBoxId": 734,
+        "gachaCeilExchangeLabelType": "limited",
+        "substituteLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 300,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 246
+        },
+        "substituteCosts": [
+          {
+            "id": 415,
+            "resourceType": "material",
+            "resourceId": 48,
+            "substituteQuantity": 10
+          }
+        ]
+      },
+      {
+        "id": 856,
+        "gachaCeilExchangeSummaryId": 246,
+        "seq": 4,
+        "resourceBoxId": 735,
+        "exchangeLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 10,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 246
+        },
+        "substituteCosts": []
+      },
+      {
+        "id": 857,
+        "gachaCeilExchangeSummaryId": 246,
+        "seq": 5,
+        "resourceBoxId": 9999,
+        "gachaCeilExchangeCost": {
+          "quantity": 1,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 246
+        },
+        "substituteCosts": []
+      }
+    ],
+    "gachaCeilItemId": 246
   },
   {
     "id": 247,
@@ -28696,6 +28806,104 @@
     "gachaCeilItemId": 484
   },
   {
+    "id": 485,
+    "seq": 201080000,
+    "assetbundleName": "ab_gacha_859",
+    "startAt": 1798862400000,
+    "endAt": 1802663999000,
+    "gachaCeilExchanges": [
+      {
+        "id": 1935,
+        "gachaCeilExchangeSummaryId": 485,
+        "seq": 1,
+        "resourceBoxId": 1595,
+        "gachaCeilExchangeLabelType": "limited",
+        "substituteLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 300,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 485
+        },
+        "substituteCosts": [
+          {
+            "id": 972,
+            "resourceType": "material",
+            "resourceId": 48,
+            "substituteQuantity": 10
+          }
+        ]
+      },
+      {
+        "id": 1936,
+        "gachaCeilExchangeSummaryId": 485,
+        "seq": 2,
+        "resourceBoxId": 1596,
+        "gachaCeilExchangeLabelType": "limited",
+        "substituteLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 300,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 485
+        },
+        "substituteCosts": [
+          {
+            "id": 973,
+            "resourceType": "material",
+            "resourceId": 48,
+            "substituteQuantity": 10
+          }
+        ]
+      },
+      {
+        "id": 1937,
+        "gachaCeilExchangeSummaryId": 485,
+        "seq": 3,
+        "resourceBoxId": 1597,
+        "gachaCeilExchangeLabelType": "limited",
+        "substituteLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 300,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 485
+        },
+        "substituteCosts": [
+          {
+            "id": 974,
+            "resourceType": "material",
+            "resourceId": 48,
+            "substituteQuantity": 10
+          }
+        ]
+      },
+      {
+        "id": 1938,
+        "gachaCeilExchangeSummaryId": 485,
+        "seq": 4,
+        "resourceBoxId": 1598,
+        "exchangeLimit": 10,
+        "gachaCeilExchangeCost": {
+          "quantity": 10,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 485
+        },
+        "substituteCosts": []
+      },
+      {
+        "id": 1939,
+        "gachaCeilExchangeSummaryId": 485,
+        "seq": 5,
+        "resourceBoxId": 9999,
+        "gachaCeilExchangeCost": {
+          "quantity": 1,
+          "resourceType": "gacha_ceil_item",
+          "resourceId": 485
+        },
+        "substituteCosts": []
+      }
+    ],
+    "gachaCeilItemId": 485
+  },
+  {
     "id": 487,
     "seq": 204795200,
     "assetbundleName": "ab_gacha_861",
@@ -29935,104 +30143,6 @@
     "gachaCeilItemId": 500
   },
   {
-    "id": 501,
-    "seq": 200216000,
-    "assetbundleName": "ab_gacha_892",
-    "startAt": 1799726400000,
-    "endAt": 1803095999000,
-    "gachaCeilExchanges": [
-      {
-        "id": 2026,
-        "gachaCeilExchangeSummaryId": 501,
-        "seq": 1,
-        "resourceBoxId": 1670,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 501
-        },
-        "substituteCosts": [
-          {
-            "id": 1029,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2027,
-        "gachaCeilExchangeSummaryId": 501,
-        "seq": 2,
-        "resourceBoxId": 1671,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 501
-        },
-        "substituteCosts": [
-          {
-            "id": 1030,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2028,
-        "gachaCeilExchangeSummaryId": 501,
-        "seq": 3,
-        "resourceBoxId": 1672,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 501
-        },
-        "substituteCosts": [
-          {
-            "id": 1031,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2029,
-        "gachaCeilExchangeSummaryId": 501,
-        "seq": 4,
-        "resourceBoxId": 1673,
-        "exchangeLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 10,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 501
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2030,
-        "gachaCeilExchangeSummaryId": 501,
-        "seq": 5,
-        "resourceBoxId": 9999,
-        "gachaCeilExchangeCost": {
-          "quantity": 1,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 501
-        },
-        "substituteCosts": []
-      }
-    ],
-    "gachaCeilItemId": 501
-  },
-  {
     "id": 502,
     "seq": 200216000,
     "assetbundleName": "ab_gacha_893",
@@ -30602,427 +30712,6 @@
       }
     ],
     "gachaCeilItemId": 506
-  },
-  {
-    "id": 507,
-    "seq": 198142400,
-    "assetbundleName": "ab_gacha_903",
-    "startAt": 1801800000000,
-    "endAt": 1805428799000,
-    "gachaCeilExchanges": [
-      {
-        "id": 2060,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 1,
-        "resourceBoxId": 698,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": [
-          {
-            "id": 1051,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2061,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 2,
-        "resourceBoxId": 699,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": [
-          {
-            "id": 1052,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2062,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 3,
-        "resourceBoxId": 700,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": [
-          {
-            "id": 1053,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2063,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 4,
-        "resourceBoxId": 701,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": [
-          {
-            "id": 1054,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2064,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 5,
-        "resourceBoxId": 702,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": [
-          {
-            "id": 1055,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2065,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 6,
-        "resourceBoxId": 703,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": [
-          {
-            "id": 1056,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2066,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 7,
-        "resourceBoxId": 704,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2067,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 8,
-        "resourceBoxId": 705,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2068,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 9,
-        "resourceBoxId": 706,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2069,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 10,
-        "resourceBoxId": 707,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2070,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 11,
-        "resourceBoxId": 708,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2071,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 12,
-        "resourceBoxId": 709,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2072,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 13,
-        "resourceBoxId": 710,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2073,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 14,
-        "resourceBoxId": 711,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2074,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 15,
-        "resourceBoxId": 712,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2075,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 16,
-        "resourceBoxId": 713,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2076,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 17,
-        "resourceBoxId": 714,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2077,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 18,
-        "resourceBoxId": 715,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2078,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 19,
-        "resourceBoxId": 716,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2079,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 20,
-        "resourceBoxId": 717,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2080,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 21,
-        "resourceBoxId": 718,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2081,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 22,
-        "resourceBoxId": 719,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2082,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 23,
-        "resourceBoxId": 720,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2083,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 24,
-        "resourceBoxId": 721,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2084,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 25,
-        "resourceBoxId": 722,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2085,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 26,
-        "resourceBoxId": 723,
-        "gachaCeilExchangeLabelType": "limited",
-        "gachaCeilExchangeCost": {
-          "quantity": 20,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2086,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 27,
-        "resourceBoxId": 724,
-        "exchangeLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 10,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2087,
-        "gachaCeilExchangeSummaryId": 507,
-        "seq": 28,
-        "resourceBoxId": 9999,
-        "gachaCeilExchangeCost": {
-          "quantity": 1,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 507
-        },
-        "substituteCosts": []
-      }
-    ],
-    "gachaCeilItemId": 507
   },
   {
     "id": 508,
@@ -32022,104 +31711,6 @@
       }
     ],
     "gachaCeilItemId": 516
-  },
-  {
-    "id": 517,
-    "seq": 195118400,
-    "assetbundleName": "ab_gacha_918",
-    "startAt": 1804824000000,
-    "endAt": 1808193599000,
-    "gachaCeilExchanges": [
-      {
-        "id": 2139,
-        "gachaCeilExchangeSummaryId": 517,
-        "seq": 1,
-        "resourceBoxId": 1740,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 517
-        },
-        "substituteCosts": [
-          {
-            "id": 1090,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2140,
-        "gachaCeilExchangeSummaryId": 517,
-        "seq": 2,
-        "resourceBoxId": 1741,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 517
-        },
-        "substituteCosts": [
-          {
-            "id": 1091,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2141,
-        "gachaCeilExchangeSummaryId": 517,
-        "seq": 3,
-        "resourceBoxId": 1742,
-        "gachaCeilExchangeLabelType": "limited",
-        "substituteLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 300,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 517
-        },
-        "substituteCosts": [
-          {
-            "id": 1092,
-            "resourceType": "material",
-            "resourceId": 48,
-            "substituteQuantity": 10
-          }
-        ]
-      },
-      {
-        "id": 2142,
-        "gachaCeilExchangeSummaryId": 517,
-        "seq": 4,
-        "resourceBoxId": 1743,
-        "exchangeLimit": 10,
-        "gachaCeilExchangeCost": {
-          "quantity": 10,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 517
-        },
-        "substituteCosts": []
-      },
-      {
-        "id": 2143,
-        "gachaCeilExchangeSummaryId": 517,
-        "seq": 5,
-        "resourceBoxId": 9999,
-        "gachaCeilExchangeCost": {
-          "quantity": 1,
-          "resourceType": "gacha_ceil_item",
-          "resourceId": 517
-        },
-        "substituteCosts": []
-      }
-    ],
-    "gachaCeilItemId": 517
   },
   {
     "id": 518,

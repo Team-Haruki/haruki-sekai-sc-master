@@ -1,254 +1,254 @@
 [
-  [
-    1,
-    1,
-    1,
-    60.0
-  ],
-  [
-    2,
-    1,
-    2,
-    20.0
-  ],
-  [
-    3,
-    1,
-    3,
-    10.0
-  ],
-  [
-    4,
-    1,
-    4,
-    8.0
-  ],
-  [
-    5,
-    1,
-    5,
-    2.0
-  ],
-  [
-    6,
-    2,
-    10,
-    0.009999999776482582
-  ],
-  [
-    7,
-    2,
-    11,
-    0.10000000149011612
-  ],
-  [
-    8,
-    2,
-    12,
-    4.889999866485596
-  ],
-  [
-    9,
-    2,
-    13,
-    40.0
-  ],
-  [
-    10,
-    2,
-    14,
-    30.0
-  ],
-  [
-    11,
-    2,
-    15,
-    25.0
-  ],
-  [
-    12,
-    3,
-    10,
-    0.10000000149011612
-  ],
-  [
-    13,
-    3,
-    11,
-    0.5
-  ],
-  [
-    14,
-    3,
-    16,
-    4.0
-  ],
-  [
-    15,
-    3,
-    12,
-    40.099998474121094
-  ],
-  [
-    16,
-    3,
-    17,
-    55.29999923706055
-  ],
-  [
-    17,
-    4,
-    18,
-    0.5
-  ],
-  [
-    18,
-    4,
-    19,
-    0.5
-  ],
-  [
-    19,
-    4,
-    20,
-    2.5
-  ],
-  [
-    20,
-    4,
-    11,
-    5.0
-  ],
-  [
-    21,
-    4,
-    16,
-    9.5
-  ],
-  [
-    22,
-    4,
-    21,
-    35.0
-  ],
-  [
-    23,
-    4,
-    17,
-    47.0
-  ],
-  [
-    24,
-    5,
-    22,
-    20.0
-  ],
-  [
-    25,
-    5,
-    23,
-    20.0
-  ],
-  [
-    26,
-    5,
-    24,
-    20.0
-  ],
-  [
-    27,
-    5,
-    25,
-    20.0
-  ],
-  [
-    28,
-    5,
-    26,
-    20.0
-  ],
-  [
-    29,
-    6,
-    4,
-    10.0
-  ],
-  [
-    30,
-    6,
-    27,
-    20.0
-  ],
-  [
-    31,
-    6,
-    28,
-    20.0
-  ],
-  [
-    32,
-    6,
-    29,
-    20.0
-  ],
-  [
-    33,
-    6,
-    30,
-    30.0
-  ],
-  [
-    34,
-    7,
-    31,
-    1.0
-  ],
-  [
-    35,
-    7,
-    32,
-    9.0
-  ],
-  [
-    36,
-    7,
-    33,
-    20.0
-  ],
-  [
-    37,
-    7,
-    34,
-    30.0
-  ],
-  [
-    38,
-    7,
-    35,
-    40.0
-  ],
-  [
-    45,
-    9,
-    42,
-    1.0
-  ],
-  [
-    46,
-    9,
-    43,
-    33.0
-  ],
-  [
-    47,
-    9,
-    44,
-    33.0
-  ],
-  [
-    48,
-    9,
-    45,
-    33.0
-  ]
+  {
+    "id": 1,
+    "randomBoxGroupId": 1,
+    "resourceBoxId": 1,
+    "rate": 60.0
+  },
+  {
+    "id": 2,
+    "randomBoxGroupId": 1,
+    "resourceBoxId": 2,
+    "rate": 20.0
+  },
+  {
+    "id": 3,
+    "randomBoxGroupId": 1,
+    "resourceBoxId": 3,
+    "rate": 10.0
+  },
+  {
+    "id": 4,
+    "randomBoxGroupId": 1,
+    "resourceBoxId": 4,
+    "rate": 8.0
+  },
+  {
+    "id": 5,
+    "randomBoxGroupId": 1,
+    "resourceBoxId": 5,
+    "rate": 2.0
+  },
+  {
+    "id": 6,
+    "randomBoxGroupId": 2,
+    "resourceBoxId": 10,
+    "rate": 0.009999999776482582
+  },
+  {
+    "id": 7,
+    "randomBoxGroupId": 2,
+    "resourceBoxId": 11,
+    "rate": 0.10000000149011612
+  },
+  {
+    "id": 8,
+    "randomBoxGroupId": 2,
+    "resourceBoxId": 12,
+    "rate": 4.889999866485596
+  },
+  {
+    "id": 9,
+    "randomBoxGroupId": 2,
+    "resourceBoxId": 13,
+    "rate": 40.0
+  },
+  {
+    "id": 10,
+    "randomBoxGroupId": 2,
+    "resourceBoxId": 14,
+    "rate": 30.0
+  },
+  {
+    "id": 11,
+    "randomBoxGroupId": 2,
+    "resourceBoxId": 15,
+    "rate": 25.0
+  },
+  {
+    "id": 12,
+    "randomBoxGroupId": 3,
+    "resourceBoxId": 10,
+    "rate": 0.10000000149011612
+  },
+  {
+    "id": 13,
+    "randomBoxGroupId": 3,
+    "resourceBoxId": 11,
+    "rate": 0.5
+  },
+  {
+    "id": 14,
+    "randomBoxGroupId": 3,
+    "resourceBoxId": 16,
+    "rate": 4.0
+  },
+  {
+    "id": 15,
+    "randomBoxGroupId": 3,
+    "resourceBoxId": 12,
+    "rate": 40.099998474121094
+  },
+  {
+    "id": 16,
+    "randomBoxGroupId": 3,
+    "resourceBoxId": 17,
+    "rate": 55.29999923706055
+  },
+  {
+    "id": 17,
+    "randomBoxGroupId": 4,
+    "resourceBoxId": 18,
+    "rate": 0.5
+  },
+  {
+    "id": 18,
+    "randomBoxGroupId": 4,
+    "resourceBoxId": 19,
+    "rate": 0.5
+  },
+  {
+    "id": 19,
+    "randomBoxGroupId": 4,
+    "resourceBoxId": 20,
+    "rate": 2.5
+  },
+  {
+    "id": 20,
+    "randomBoxGroupId": 4,
+    "resourceBoxId": 11,
+    "rate": 5.0
+  },
+  {
+    "id": 21,
+    "randomBoxGroupId": 4,
+    "resourceBoxId": 16,
+    "rate": 9.5
+  },
+  {
+    "id": 22,
+    "randomBoxGroupId": 4,
+    "resourceBoxId": 21,
+    "rate": 35.0
+  },
+  {
+    "id": 23,
+    "randomBoxGroupId": 4,
+    "resourceBoxId": 17,
+    "rate": 47.0
+  },
+  {
+    "id": 24,
+    "randomBoxGroupId": 5,
+    "resourceBoxId": 22,
+    "rate": 20.0
+  },
+  {
+    "id": 25,
+    "randomBoxGroupId": 5,
+    "resourceBoxId": 23,
+    "rate": 20.0
+  },
+  {
+    "id": 26,
+    "randomBoxGroupId": 5,
+    "resourceBoxId": 24,
+    "rate": 20.0
+  },
+  {
+    "id": 27,
+    "randomBoxGroupId": 5,
+    "resourceBoxId": 25,
+    "rate": 20.0
+  },
+  {
+    "id": 28,
+    "randomBoxGroupId": 5,
+    "resourceBoxId": 26,
+    "rate": 20.0
+  },
+  {
+    "id": 29,
+    "randomBoxGroupId": 6,
+    "resourceBoxId": 4,
+    "rate": 10.0
+  },
+  {
+    "id": 30,
+    "randomBoxGroupId": 6,
+    "resourceBoxId": 27,
+    "rate": 20.0
+  },
+  {
+    "id": 31,
+    "randomBoxGroupId": 6,
+    "resourceBoxId": 28,
+    "rate": 20.0
+  },
+  {
+    "id": 32,
+    "randomBoxGroupId": 6,
+    "resourceBoxId": 29,
+    "rate": 20.0
+  },
+  {
+    "id": 33,
+    "randomBoxGroupId": 6,
+    "resourceBoxId": 30,
+    "rate": 30.0
+  },
+  {
+    "id": 34,
+    "randomBoxGroupId": 7,
+    "resourceBoxId": 31,
+    "rate": 1.0
+  },
+  {
+    "id": 35,
+    "randomBoxGroupId": 7,
+    "resourceBoxId": 32,
+    "rate": 9.0
+  },
+  {
+    "id": 36,
+    "randomBoxGroupId": 7,
+    "resourceBoxId": 33,
+    "rate": 20.0
+  },
+  {
+    "id": 37,
+    "randomBoxGroupId": 7,
+    "resourceBoxId": 34,
+    "rate": 30.0
+  },
+  {
+    "id": 38,
+    "randomBoxGroupId": 7,
+    "resourceBoxId": 35,
+    "rate": 40.0
+  },
+  {
+    "id": 45,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 42,
+    "rate": 1.0
+  },
+  {
+    "id": 46,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 43,
+    "rate": 33.0
+  },
+  {
+    "id": 47,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 44,
+    "rate": 33.0
+  },
+  {
+    "id": 48,
+    "randomBoxGroupId": 9,
+    "resourceBoxId": 45,
+    "rate": 33.0
+  }
 ]

@@ -18872,6 +18872,41 @@
     "totalNoteCount": 1103
   },
   {
+    "id": 2926,
+    "musicId": 586,
+    "musicDifficulty": "easy",
+    "playLevel": 6,
+    "totalNoteCount": 191
+  },
+  {
+    "id": 2927,
+    "musicId": 586,
+    "musicDifficulty": "normal",
+    "playLevel": 13,
+    "totalNoteCount": 299
+  },
+  {
+    "id": 2928,
+    "musicId": 586,
+    "musicDifficulty": "hard",
+    "playLevel": 18,
+    "totalNoteCount": 575
+  },
+  {
+    "id": 2929,
+    "musicId": 586,
+    "musicDifficulty": "expert",
+    "playLevel": 25,
+    "totalNoteCount": 903
+  },
+  {
+    "id": 2930,
+    "musicId": 586,
+    "musicDifficulty": "master",
+    "playLevel": 31,
+    "totalNoteCount": 1087
+  },
+  {
     "id": 2931,
     "musicId": 587,
     "musicDifficulty": "easy",
@@ -20552,6 +20587,41 @@
     "totalNoteCount": 1030
   },
   {
+    "id": 3201,
+    "musicId": 641,
+    "musicDifficulty": "easy",
+    "playLevel": 9,
+    "totalNoteCount": 366
+  },
+  {
+    "id": 3202,
+    "musicId": 641,
+    "musicDifficulty": "normal",
+    "playLevel": 14,
+    "totalNoteCount": 463
+  },
+  {
+    "id": 3203,
+    "musicId": 641,
+    "musicDifficulty": "hard",
+    "playLevel": 17,
+    "totalNoteCount": 663
+  },
+  {
+    "id": 3204,
+    "musicId": 641,
+    "musicDifficulty": "expert",
+    "playLevel": 27,
+    "totalNoteCount": 970
+  },
+  {
+    "id": 3205,
+    "musicId": 641,
+    "musicDifficulty": "master",
+    "playLevel": 30,
+    "totalNoteCount": 1224
+  },
+  {
     "id": 3206,
     "musicId": 642,
     "musicDifficulty": "easy",
@@ -21728,6 +21798,41 @@
     "totalNoteCount": 826
   },
   {
+    "id": 3446,
+    "musicId": 690,
+    "musicDifficulty": "easy",
+    "playLevel": 7,
+    "totalNoteCount": 290
+  },
+  {
+    "id": 3447,
+    "musicId": 690,
+    "musicDifficulty": "normal",
+    "playLevel": 12,
+    "totalNoteCount": 388
+  },
+  {
+    "id": 3448,
+    "musicId": 690,
+    "musicDifficulty": "hard",
+    "playLevel": 18,
+    "totalNoteCount": 813
+  },
+  {
+    "id": 3449,
+    "musicId": 690,
+    "musicDifficulty": "expert",
+    "playLevel": 24,
+    "totalNoteCount": 857
+  },
+  {
+    "id": 3450,
+    "musicId": 690,
+    "musicDifficulty": "master",
+    "playLevel": 29,
+    "totalNoteCount": 1018
+  },
+  {
     "id": 3451,
     "musicId": 691,
     "musicDifficulty": "easy",
@@ -21798,6 +21903,41 @@
     "totalNoteCount": 870
   },
   {
+    "id": 3461,
+    "musicId": 693,
+    "musicDifficulty": "easy",
+    "playLevel": 6,
+    "totalNoteCount": 186
+  },
+  {
+    "id": 3462,
+    "musicId": 693,
+    "musicDifficulty": "normal",
+    "playLevel": 12,
+    "totalNoteCount": 371
+  },
+  {
+    "id": 3463,
+    "musicId": 693,
+    "musicDifficulty": "hard",
+    "playLevel": 17,
+    "totalNoteCount": 569
+  },
+  {
+    "id": 3464,
+    "musicId": 693,
+    "musicDifficulty": "expert",
+    "playLevel": 24,
+    "totalNoteCount": 845
+  },
+  {
+    "id": 3465,
+    "musicId": 693,
+    "musicDifficulty": "master",
+    "playLevel": 29,
+    "totalNoteCount": 991
+  },
+  {
     "id": 3471,
     "musicId": 695,
     "musicDifficulty": "easy",
@@ -21866,6 +22006,76 @@
     "musicDifficulty": "master",
     "playLevel": 29,
     "totalNoteCount": 795
+  },
+  {
+    "id": 3481,
+    "musicId": 697,
+    "musicDifficulty": "easy",
+    "playLevel": 9,
+    "totalNoteCount": 287
+  },
+  {
+    "id": 3482,
+    "musicId": 697,
+    "musicDifficulty": "normal",
+    "playLevel": 14,
+    "totalNoteCount": 500
+  },
+  {
+    "id": 3483,
+    "musicId": 697,
+    "musicDifficulty": "hard",
+    "playLevel": 20,
+    "totalNoteCount": 890
+  },
+  {
+    "id": 3484,
+    "musicId": 697,
+    "musicDifficulty": "expert",
+    "playLevel": 28,
+    "totalNoteCount": 1105
+  },
+  {
+    "id": 3485,
+    "musicId": 697,
+    "musicDifficulty": "master",
+    "playLevel": 33,
+    "totalNoteCount": 1341
+  },
+  {
+    "id": 3486,
+    "musicId": 698,
+    "musicDifficulty": "easy",
+    "playLevel": 6,
+    "totalNoteCount": 192
+  },
+  {
+    "id": 3487,
+    "musicId": 698,
+    "musicDifficulty": "normal",
+    "playLevel": 13,
+    "totalNoteCount": 379
+  },
+  {
+    "id": 3488,
+    "musicId": 698,
+    "musicDifficulty": "hard",
+    "playLevel": 17,
+    "totalNoteCount": 664
+  },
+  {
+    "id": 3489,
+    "musicId": 698,
+    "musicDifficulty": "expert",
+    "playLevel": 24,
+    "totalNoteCount": 920
+  },
+  {
+    "id": 3490,
+    "musicId": 698,
+    "musicDifficulty": "master",
+    "playLevel": 29,
+    "totalNoteCount": 1029
   },
   {
     "id": 3491,
@@ -21971,6 +22181,41 @@
     "musicDifficulty": "master",
     "playLevel": 31,
     "totalNoteCount": 1421
+  },
+  {
+    "id": 3516,
+    "musicId": 704,
+    "musicDifficulty": "easy",
+    "playLevel": 8,
+    "totalNoteCount": 221
+  },
+  {
+    "id": 3517,
+    "musicId": 704,
+    "musicDifficulty": "normal",
+    "playLevel": 12,
+    "totalNoteCount": 358
+  },
+  {
+    "id": 3518,
+    "musicId": 704,
+    "musicDifficulty": "hard",
+    "playLevel": 19,
+    "totalNoteCount": 708
+  },
+  {
+    "id": 3519,
+    "musicId": 704,
+    "musicDifficulty": "expert",
+    "playLevel": 26,
+    "totalNoteCount": 930
+  },
+  {
+    "id": 3520,
+    "musicId": 704,
+    "musicDifficulty": "master",
+    "playLevel": 31,
+    "totalNoteCount": 1201
   },
   {
     "id": 3531,
@@ -22113,6 +22358,41 @@
     "totalNoteCount": 754
   },
   {
+    "id": 3586,
+    "musicId": 718,
+    "musicDifficulty": "easy",
+    "playLevel": 6,
+    "totalNoteCount": 247
+  },
+  {
+    "id": 3587,
+    "musicId": 718,
+    "musicDifficulty": "normal",
+    "playLevel": 13,
+    "totalNoteCount": 349
+  },
+  {
+    "id": 3588,
+    "musicId": 718,
+    "musicDifficulty": "hard",
+    "playLevel": 17,
+    "totalNoteCount": 587
+  },
+  {
+    "id": 3589,
+    "musicId": 718,
+    "musicDifficulty": "expert",
+    "playLevel": 25,
+    "totalNoteCount": 861
+  },
+  {
+    "id": 3590,
+    "musicId": 718,
+    "musicDifficulty": "master",
+    "playLevel": 30,
+    "totalNoteCount": 875
+  },
+  {
     "id": 3591,
     "musicId": 719,
     "musicDifficulty": "easy",
@@ -22146,6 +22426,41 @@
     "musicDifficulty": "master",
     "playLevel": 30,
     "totalNoteCount": 961
+  },
+  {
+    "id": 3596,
+    "musicId": 720,
+    "musicDifficulty": "easy",
+    "playLevel": 6,
+    "totalNoteCount": 139
+  },
+  {
+    "id": 3597,
+    "musicId": 720,
+    "musicDifficulty": "normal",
+    "playLevel": 11,
+    "totalNoteCount": 147
+  },
+  {
+    "id": 3598,
+    "musicId": 720,
+    "musicDifficulty": "hard",
+    "playLevel": 17,
+    "totalNoteCount": 419
+  },
+  {
+    "id": 3599,
+    "musicId": 720,
+    "musicDifficulty": "expert",
+    "playLevel": 23,
+    "totalNoteCount": 544
+  },
+  {
+    "id": 3600,
+    "musicId": 720,
+    "musicDifficulty": "master",
+    "playLevel": 29,
+    "totalNoteCount": 627
   },
   {
     "id": 3611,
@@ -23469,6 +23784,13 @@
     "musicDifficulty": "append",
     "playLevel": 30,
     "totalNoteCount": 939
+  },
+  {
+    "id": 4137,
+    "musicId": 690,
+    "musicDifficulty": "append",
+    "playLevel": 28,
+    "totalNoteCount": 1171
   },
   {
     "id": 4138,

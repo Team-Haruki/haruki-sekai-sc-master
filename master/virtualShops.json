@@ -6409,7 +6409,7 @@
   },
   {
     "id": 316,
-    "name": "2026甘酒ショップ",
+    "name": "2027无醇甜米酒",
     "virtualShopDisplayType": "out_of_scope",
     "virtualShopItems": [
       {
@@ -6481,6 +6481,23 @@
       }
     ],
     "virtualShopType": "other"
+  },
+  {
+    "id": 335,
+    "name": "元旦2027",
+    "virtualShopDisplayType": "out_of_scope",
+    "virtualShopItems": [
+      {
+        "costPaidJewel": 1000,
+        "id": 550,
+        "resourceBoxId": 442,
+        "seq": 99814,
+        "startAt": 1798700400000,
+        "virtualShopId": 335,
+        "virtualShopItemType": "coordinate"
+      }
+    ],
+    "virtualShopType": "special_live"
   },
   {
     "id": 1007,
